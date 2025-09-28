@@ -89,6 +89,7 @@ export default function UserProfiles() {
         getLabel={(item) =>
           `${item.firstName} ${item.lastName} (${item.address.city})`
         }
+        
         placeholder="async Select users..."
         onChange={setSelectedUsers}
         // async={true}

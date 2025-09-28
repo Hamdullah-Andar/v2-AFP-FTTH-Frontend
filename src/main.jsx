@@ -18,6 +18,7 @@ createRoot(document.getElementById("root")).render(
   <StrictMode>
     <Provider store={store}>
       <QueryClientProvider client={queryClient}>
+        
         <ThemeProvider>
           <ToastContainer
             position="top-right"

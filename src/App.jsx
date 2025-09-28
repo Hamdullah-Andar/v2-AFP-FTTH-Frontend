@@ -13,6 +13,7 @@ import { ScrollToTop } from "./components/common/ScrollToTop";
 import Home from "./pages/Dashboard/Home";
 import TestingPage from "./pages/TestingPage";
 import CustomDataTable from "./pages/Tables/BasicTables";
+import UsersPage from "./pages/Users";
 
 export default function App() {
   return (
@@ -24,6 +25,7 @@ export default function App() {
             <Route index element={<Home />} />
             <Route path="/profile" element={<UserProfiles />} />
             <Route path="/test" element={<TestingPage />} />
+            <Route path="/users" element={<UsersPage />} />
             <Route path="/calendar" element={<Calendar />} />
             <Route path="/blank" element={<Blank />} /> 
             <Route path="/form-elements" element={<FormElements />} /> 
